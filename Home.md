@@ -1,6 +1,6 @@
 Welcome to the SeleniumAutomation wiki!
 
-**Contents: **
+**Contents**: 
 
 * Handle Multiple Windows in Selenium Webdriver
 
